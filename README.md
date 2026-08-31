@@ -243,20 +243,20 @@ Proyecto_Integrador_DMC_G6/
 ├── README.md
 │── src/
 │   ├── ingestion/
-|       ├── notebooks/
-│          ├── ingesta/
+|       └── notebooks/
+│          └── ingesta/
 |              ├── SQL
-|              ├── python
+|              └── python
 │   ├── transformations/
 │       ├── 02_bronze/
 |              ├── SQL
-|              ├── python
+|              └── python
 │       ├── 03_silver/
 |              ├── SQL
-|              ├── python
+|              └── python
 │       └── 04_gold/
 |              ├── SQL
-|              ├── python
+|              └── python
 │
 ├── powerbi/
 │   └── dashboards/
