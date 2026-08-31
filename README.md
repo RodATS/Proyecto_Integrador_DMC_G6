@@ -241,27 +241,22 @@ La estructura propuesta para centralizar los componentes del proyecto es:
 Proyecto_Integrador_DMC_G6/
 │
 ├── README.md
-│
-├── data/
-│   ├── raw/
-│   ├── bronze/
-│   ├── silver/
-│   └── gold/
-│
-├── notebooks/
-│   ├── 01_ingesta/
-│   ├── 02_bronze/
-│   ├── 03_silver/
-│   └── 04_gold/
-│
-├── src/
+│── src/
 │   ├── ingestion/
+|       ├── notebooks/
+│          ├── ingesta/
+|              ├── SQL
+|              ├── python
 │   ├── transformations/
-│   └── utilities/
-│
-├── sql/
-│   ├── extraction/
-│   └── transformations/
+│       ├── 02_bronze/
+|              ├── SQL
+|              ├── python
+│       ├── 03_silver/
+|              ├── SQL
+|              ├── python
+│       └── 04_gold/
+|              ├── SQL
+|              ├── python
 │
 ├── powerbi/
 │   └── dashboards/
